@@ -31,7 +31,7 @@ SecureLinuxOps is a practical Linux security project focused on hardening a Cent
 - Compliance-ready auditing
 
 ## 📄 Documentation
-Detailed project documentation is available inside the `documentation` folder.
-
+Detailed project documentation is available inside the
+[`documentation`](documentation/Linux%20Server%20Hardening%20%26%20Automation.pdf) folder.
 ## 👤 Author
 Ashwin Dumane  
